@@ -1,0 +1,15 @@
+{
+    "redirects": [
+      {
+        "source": "/(.*)",
+        "has": [
+          {
+            "type": "host",
+            "value": "addmyline.com"
+          }
+        ],
+        "destination": "https://www.addmyline.com/$1",
+        "permanent": true
+      }
+    ]
+  }
